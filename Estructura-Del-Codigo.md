@@ -59,5 +59,6 @@ Métodos:
 
 Diagrama De Clases:
 
-![Diagrama Juego De Cartas (1)](https://github.com/user-attachments/assets/1e066056-37d5-46bd-ac8e-1f140c6297e1)
+![Diagrama Juego De Cartas 2](https://github.com/user-attachments/assets/1bf6ceba-c5b2-422b-9c2e-aa6076ccd0d4)
+
 
