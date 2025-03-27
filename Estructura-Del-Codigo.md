@@ -58,3 +58,6 @@ Métodos:
 * bool final(): Método que determina si el juego ha terminado.
 
 Diagrama De Clases:
+
+![Diagrama Juego De Cartas (1)](https://github.com/user-attachments/assets/1e066056-37d5-46bd-ac8e-1f140c6297e1)
+
