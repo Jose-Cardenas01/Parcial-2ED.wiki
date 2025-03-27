@@ -6,8 +6,8 @@ Descripción: Esta clase representa un conjunto de cartas. Se encarga de gestion
 
 Atributos:
 
-> vector<Mazo> cartas: Un vector que contiene las cartas del mazo.
-> int size: El tamaño del mazo (número de cartas).
+* vector<Mazo> cartas: Un vector que contiene las cartas del mazo.
+* int size: El tamaño del mazo (número de cartas).
 
 Métodos:
 
@@ -24,12 +24,12 @@ Descripción: Esta clase maneja la lógica de los jugadores en el juego. Se enca
 
 Atributos:
 
-> int numcartas: Número de cartas que tiene el jugador.
-> int numpla: Número de jugadores en la partida.
-> Mazo m: El mazo de cartas del jugador.
-> vector<Jugadores> players: Vector que contiene todos los jugadores.
-> int id: Identificador único del jugador.
-> int puntos: Puntos acumulados por el jugador.
+* int numcartas: Número de cartas que tiene el jugador.
+* int numpla: Número de jugadores en la partida.
+* Mazo m: El mazo de cartas del jugador.
+* vector<Jugadores> players: Vector que contiene todos los jugadores.
+* int id: Identificador único del jugador.
+* int puntos: Puntos acumulados por el jugador.
 
 Métodos:
 
@@ -45,11 +45,11 @@ Descripción: Esta clase controla el flujo del juego y gestiona los turnos de lo
 
 Atributos:
 
-> int contador: Contador de rondas jugadas.
-> Jugadores jug: Instancia de la clase Jugadores que representa a los jugadores en el juego.
-> Mazo m: El mazo de cartas utilizado en el tablero.
-> vector<Mazo> cartastemp: Vector que almacena cartas temporales durante el juego.
-> int jugadores: Número total de jugadores en la partida.
+*  int contador: Contador de rondas jugadas.
+*  Jugadores jug: Instancia de la clase Jugadores que representa a los jugadores en el juego.
+*  Mazo m: El mazo de cartas utilizado en el tablero.
+*  vector<Mazo> cartastemp: Vector que almacena cartas temporales durante el juego.
+*  int jugadores: Número total de jugadores en la partida.
 
 Métodos:
 
