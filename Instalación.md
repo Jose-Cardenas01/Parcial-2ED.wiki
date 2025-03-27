@@ -4,9 +4,11 @@ Requisitos
 Sistema operativo: Este proyecto es compatible con Windows, Linux o MacOS.
 
 Compilación
+
  Para compilar el juego, ejecuta el siguiente comando en la terminal:  g++ -o juego main.cpp Jugadores.cpp Mazo.cpp Tablero.cpp -std=c++11
 
 Ejecución
+
 Para jugar, ejecuta el siguiente comando según tu sistema operativo: En Linux/Mac es con ./juego y en Windows es con juego.exe
 
 Uso:
