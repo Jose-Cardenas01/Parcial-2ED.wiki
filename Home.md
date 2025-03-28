@@ -6,10 +6,11 @@ Objetivo del Juego
 
 El objetivo es ganar la mayor cantidad de rondas posibles. En cada ronda, los jugadores deben tirar una carta y la mejor jugada gana. 
 
-Indice:
-Instalación
-Estructura Del Codigo
+Índice:
 
+[[Instalación]]
+[[Estructura Del Codigo]]
+[[Contribuciones]]
 
 
 Descripción del Proyecto
