@@ -8,9 +8,9 @@ El objetivo es ganar la mayor cantidad de rondas posibles. En cada ronda, los ju
 
 Índice:
 
-[[Instalación]]
-[[Estructura Del Codigo]]
-[[Contribuciones]]
+1. [[Instalación]]
+2. [[Estructura Del Codigo]]
+3. [[Contribuciones]]
 
 
 Descripción del Proyecto
