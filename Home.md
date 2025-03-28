@@ -8,6 +8,8 @@ El objetivo es ganar la mayor cantidad de rondas posibles. En cada ronda, los ju
 
 Indice:
 Instalación
+Estructura Del Codigo
+
 
 
 Descripción del Proyecto
